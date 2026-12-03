@@ -107,17 +107,51 @@ Dense monocular depth prediction for difficult low light imagery using transfer 
 
 ## Applied data science
 
-### [Native Chefs | Business Data Analytics](./projects/native_chefs/README.md)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-Real business transactional analysis from IIT Madras Business Data Management coursework, covering payment reconciliation, outstanding revenue, dish demand and customer behaviour. Historical case study with data provenance and reproducibility limitations documented.
+### [Native Chefs Business Analytics](./projects/native_chefs/README.md)
 
-### [CrimeCast | Multiclass Classification](https://github.com/output9/crimecast-6-class-classification)
+Real business data analysis covering payment reconciliation, revenue visibility, dish demand and customer behaviour.
 
-Predictive machine learning project for six class classification.
+**Context:** IIT Madras Business Data Management  
+**Core:** Python | Pandas | Matplotlib | EDA
+
+</td>
+<td width="50%" valign="top">
+
+### [CrimeCast Classification](https://github.com/output9/crimecast-6-class-classification)
+
+Six class prediction from structured incident data using classical machine learning and gradient boosting.
+
+**Recorded accuracy:** 95.23% tuned XGBoost  
+**Core:** XGBoost | CatBoost | LightGBM | scikit learn
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### [Low Resource Emotion Classification](https://github.com/output9/low-resource-emotion-classification)
 
-Classification project in a low resource setting.
+Multilingual emotion classification using parameter efficient adaptation of Gemma 3.
+
+**Scope:** Six emotion classes | Experimental setup  
+**Core:** Gemma 3 | LoRA | PyTorch | Transformers
+
+</td>
+<td width="50%" valign="top">
+
+### [Generative Image Modelling](https://github.com/output9/test-gan-competition)
+
+Adversarial image generation and experimentation with generator and discriminator training.
+
+**Core:** PyTorch | GANs | Generative Modelling
+
+</td>
+</tr>
+</table>
 
 ## Engineering lens
 
