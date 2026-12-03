@@ -105,6 +105,20 @@ Dense monocular depth prediction for difficult low light imagery using transfer 
 </tr>
 </table>
 
+## Applied data science
+
+### [Native Chefs | Business Data Analytics](./projects/native_chefs/README.md)
+
+Real business transactional analysis from IIT Madras Business Data Management coursework, covering payment reconciliation, outstanding revenue, dish demand and customer behaviour. Historical case study with data provenance and reproducibility limitations documented.
+
+### [CrimeCast | Multiclass Classification](https://github.com/output9/crimecast-6-class-classification)
+
+Predictive machine learning project for six class classification.
+
+### [Low Resource Emotion Classification](https://github.com/output9/low-resource-emotion-classification)
+
+Classification project in a low resource setting.
+
 ## Engineering lens
 
 <table>
