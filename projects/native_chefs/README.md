@@ -1,113 +1,182 @@
-# Native Chefs | Business Data Analytics and Revenue Intelligence
+<p align="center">
+  <img src="./assets/hero.svg" width="100%" alt="Native Chefs business data analytics and revenue intelligence"/>
+</p>
 
-**Author:** Siddharth Ranjeet Umathe  
-**Academic context:** Business Data Management, BS in Data Science and Applications, IIT Madras  
-**Analysis period:** January to March 2024  
-**Tools:** Python, Pandas, Matplotlib, exploratory data analysis, descriptive statistics and pivot summaries.
+<p align="center">
+  <a href="https://github.com/output9"><img src="https://img.shields.io/badge/Author%20Profile-091713?style=for-the-badge&logo=github&logoColor=5EEAD4" alt="Author Profile"/></a>
+  <img src="https://img.shields.io/badge/IIT%20Madras-Business%20Data%20Management-122923?style=for-the-badge&labelColor=091713" alt="IIT Madras Business Data Management"/>
+</p>
 
-## Overview
+## What this project is
 
-Native Chefs is a home cooked food delivery business connecting customers with home chefs. This project examined real business transactions to identify unpaid orders, understand dish performance, evaluate customer ordering behaviour and develop actionable operational recommendations.
+An applied data science project using real transactional data from Native Chefs, a home cooked food delivery business. The analysis connects payment reconciliation, revenue visibility, menu demand and customer behaviour with practical business decisions.
 
-The focus was diagnostic and descriptive data science: translating commercial questions into measurable indicators and using transactional evidence to support decisions. This is an archival case study of the original academic project, not a newly trained predictive model.
+Completed as part of Business Data Management coursework at IIT Madras in 2024.
 
-## Business questions
+<table>
+<tr>
+<td width="25%" align="center"><b>3 months</b><br/><sub>Analysis window</sub></td>
+<td width="25%" align="center"><b>408</b><br/><sub>Reported orders</sub></td>
+<td width="25%" align="center"><b>168</b><br/><sub>Orders for top ten dishes</sub></td>
+<td width="25%" align="center"><b>4 dimensions</b><br/><sub>Revenue, demand, menu, customers</sub></td>
+</tr>
+</table>
 
-1. How can outstanding payments be identified and reconciled?
-2. Which payment channels are most frequently used, and where are unpaid orders concentrated?
-3. Which dishes attract the most demand, and which generate the most revenue?
-4. How does ordering activity vary across months and occasions?
-5. Which customers exhibit repeat purchasing behaviour and high commercial value?
+## Business problem
 
-## Data and methodology
+Native Chefs needed clearer visibility into outstanding payments, customer preferences and operational demand. The project translated these commercial questions into measurable indicators.
 
-The historical dataset covered January through March 2024. The original schema, as recorded in project discussions, included:
+<table>
+<tr>
+<td width="50%" valign="top">
 
-| Field | Analytical purpose |
-| --- | --- |
-| Order Number | Order identification and aggregation |
-| Order Date | Time based demand analysis |
-| Customer | Customer level aggregation |
-| Delivery Date, Pickup Time | Operational context |
-| Dish, Qty | Product demand and quantities |
-| Additional Cost, Total Amount, Revenue | Transaction economics |
-| Payment Status, Payment Mode | Payment reconciliation |
-| Order Source | Channel analysis |
+### Revenue intelligence
 
-The original workflow involved selecting and structuring relevant fields, data cleaning, preprocessing, descriptive analysis, pivot summaries and visualisation. Historical report wording indicates that missing values were not imputed. Missing payment method information should not be treated as proof of nonpayment.
+Identify unpaid transactions, reconcile recorded payments and quantify outstanding balances without treating them as permanent losses.
 
-The analytical grain matters: an order can contain multiple dish records. Before reproducing the calculations, verify whether monetary values are recorded at order or line item level and whether Order Number uniquely identifies the relevant unit. Avoid double counting repeated order totals.
+</td>
+<td width="50%" valign="top">
 
-## Historical findings
+### Product intelligence
 
-The following results are reconstructed from contemporary project discussions and portfolio documentation. Original notebooks and source data are not currently available in this repository, so the numerical results are historical reported observations rather than independently reproduced benchmarks.
+Compare popular dishes with revenue generating dishes and identify opportunities for menu optimisation.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Customer intelligence
+
+Analyse repeat purchase behaviour, ordering frequency and opportunities for retention.
+
+</td>
+<td width="50%" valign="top">
+
+### Demand intelligence
+
+Understand monthly order activity and investigate festival related demand.
+
+</td>
+</tr>
+</table>
+
+## Analytical workflow
+
+```text
+Transactional records
+  to data cleaning and preprocessing
+  to order, dish and customer aggregation
+  to descriptive statistics and exploratory visualisation
+  to business interpretation and recommendations
+```
+
+The analysis used Python, Pandas, Matplotlib, descriptive summaries and pivot based analysis. The distinction between order level and dish level records is important: aggregating repeated order totals can overstate revenue.
+
+## Results
+
+<p align="center">
+  <img src="./assets/monthly_orders.svg" width="100%" alt="Monthly order volume: January 144, February 118, March 146"/>
+</p>
+
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### Demand across time
 
-| Month | Reported order count |
-| --- | ---: |
-| January | 144 |
-| February | 118 |
-| March | 146 |
-| Total | 408 |
+February volume declined by approximately 18.1% compared with January. March recovered by approximately 23.7%. The historical analysis noted a demand peak around Holi, although three months cannot establish recurring seasonality.
 
-February order volume was approximately 18.1% lower than January. March recovered by approximately 23.7% compared with February. The original report also noted a demand peak around the Holi period. Three months alone are insufficient to establish recurring annual seasonality.
-
-### Payment behaviour and revenue
-
-Historical analysis identified UPI as the most common recorded payment mode, followed by Cash on Delivery and Razorpay. Cash on Delivery was noted as prominently associated with outstanding payments in the original report discussion.
-
-The project identified a gap between potential revenue and recorded paid revenue. Exact financial amounts are withheld here pending source reconciliation and permission to disclose commercially sensitive figures.
-
-A sound reconstruction would calculate:
- 
-* Potential revenue: eligible billed amounts, deduplicated at the correct transaction grain.
-* Realised revenue: eligible amounts with verified paid status.
-* Outstanding amount: eligible unpaid balances, accounting for cancellations, refunds and partial payments where available.
-* Outstanding percentage: outstanding amount divided by potential revenue.
- 
-An unpaid balance is not necessarily a permanent loss. Missing payment status and missing payment mode must be distinguished from explicitly unpaid transactions.
+</td>
+<td width="50%" valign="top">
 
 ### Dish performance
 
-Historical summaries reported that the ten most popular dishes accounted for 168 orders, with individual counts ranging from 11 to 36. Approximately 81 dishes appeared only once in the reported demand summary. The original report distinguished popular dishes from high revenue dishes.
+The ten most popular dishes accounted for 168 reported orders, ranging from 11 to 36 per dish. Approximately 81 dishes appeared only once in the historical summary.
 
-These results suggest an opportunity to compare demand, revenue contribution, availability and profitability before making menu decisions. Profitability cannot be inferred from revenue alone.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Payment behaviour
+
+UPI was the most common recorded payment channel, followed by Cash on Delivery and Razorpay. The analysis identified outstanding balances and gaps in payment visibility.
+
+</td>
+<td width="50%" valign="top">
 
 ### Customer behaviour
 
-The earlier analysis reported a selected group of customers with order counts ranging from 7 to 21, averaging approximately 10. The group definition and calculation denominator require verification. The original report identified loyal and high value customers as important for retention opportunities.
+A selected customer group reportedly ordered between 7 and 21 times, with an average near 10. The original group definition requires verification before broader conclusions are drawn.
 
-No customer names, contact details, individual transaction histories or raw business records are published.
+</td>
+</tr>
+</table>
 
-## Recommendations
+These are reported historical findings. The chart is a new visualisation of the recorded monthly counts, not an original project output or independently reproduced result.
 
-| Area | Proposed action |
-| --- | --- |
-| Payment reconciliation | Establish regular reconciliation of order and payment records, track outstanding balances, and separate missing information from unpaid status. |
-| Data quality | Use consistent customer and order identifiers, explicit payment states, and reliable recording of transaction amounts. |
-| Menu planning | Compare demand and revenue by dish; add cost and availability information before making profitability decisions. |
-| Customer retention | Examine repeat purchase frequency and spending to identify relevant retention opportunities. |
-| Demand planning | Monitor daily and monthly activity and test whether occasion based demand patterns recur over longer periods. |
-| Reporting | Build a recurring dashboard for order counts, payment status, revenue, product performance and customer metrics. |
+## Data and methodology
 
-These are recommendations, not claims of implementation or measured business impact.
+| Data dimension | Recorded fields |
+|---|---|
+| Order identity | Order Number, Order Date |
+| Customer | Customer |
+| Operations | Delivery Date, Pickup Time, Order Source |
+| Product | Dish, Qty |
+| Financial | Additional Cost, Total Amount, Revenue |
+| Payments | Payment Status, Payment Mode |
 
-## Reproducibility and limitations
+The workflow involved cleaning and selecting relevant attributes, preparing analytical summaries, grouping records by date, customer, dish and payment status, and interpreting the findings against the business questions.
 
-* The original raw data, cleaned data, final report and notebooks are not included.
-* Historical results have not been rerun or independently validated.
-* Three months of data constrain seasonal inference.
-* Missing payment information and potentially mixed transaction grain require careful handling.
-* The project is descriptive and diagnostic; forecasting, clustering and causal inference were not established as completed work.
-* The original data must not be redistributed without business permission and suitable anonymisation.
+Missing payment information must be distinguished from explicit nonpayment. Historical report wording indicates that missing values were not imputed.
+
+## Revenue reconciliation
+
+The analytical framework distinguishes four financial measures:
+
+| Metric | Definition |
+|---|---|
+| Potential revenue | Eligible billed amounts at the correct transaction grain |
+| Realised revenue | Amounts with verified paid status |
+| Outstanding balance | Eligible unpaid amounts, adjusted for cancellations, refunds and partial payments where available |
+| Outstanding percentage | Outstanding balance divided by potential revenue |
+
+The original project identified a gap between potential and recorded paid revenue. Exact commercial amounts are not published pending source verification and permission to disclose them.
+
+## Business recommendations
+
+| Finding | Recommended response |
+|---|---|
+| Outstanding payments | Regular reconciliation and collection tracking |
+| Incomplete payment information | Standardised payment states and consistent transaction recording |
+| Concentrated dish demand | Evaluate menu demand, revenue, cost and availability together |
+| Repeat purchasing | Identify retention opportunities using frequency and spend |
+| Monthly demand variation | Monitor demand across a longer time window |
+| Reporting gaps | Consolidate recurring financial and operational metrics |
+
+These are analytical recommendations, not verified claims of implementation or financial impact.
+
+## Project structure
+
+```text
+native_chefs/
+  README.md
+  assets/
+    hero.svg
+    monthly_orders.svg
+```
+
+This is an archival case study. Original notebooks, raw and cleaned datasets and academic reports are not currently included. No customer identifiers or individual transactions are published. All reported metrics require original data verification before reproduction.
 
 ## Future extensions
 
-Potential extensions include an anonymised reproducible analysis notebook, a Streamlit dashboard, RFM customer segmentation, demand forecasting with time based validation, payment anomaly detection and menu profitability analysis. These are proposed future work rather than completed components.
+An anonymised reproducible analysis notebook, interactive business dashboard, RFM segmentation, demand forecasting with time based validation, payment anomaly detection and menu profitability analysis would extend the project. These are proposed extensions, not completed components.
 
-## Skills demonstrated
+## Technology
 
-Business problem formulation, exploratory data analysis, data preprocessing, descriptive statistics, data aggregation, payment and revenue analysis, product performance analysis, customer analytics, data visualisation and business decision support.
+**Python | Pandas | Matplotlib | Exploratory Data Analysis | Descriptive Statistics | Business Intelligence**
 
-[Back to portfolio](https://github.com/output9) | [Professional portfolio](https://siddharthumathe.com/work)
+<p align="center">
+  <a href="https://github.com/output9"><b>More Applied AI and Data Science projects</b></a>
+</p>
