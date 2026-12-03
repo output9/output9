@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Native Chefs business data analytics">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#091713"/><stop offset="1" stop-color="#122923"/></linearGradient><radialGradient id="g"><stop stop-color="#5EEAD4" stop-opacity=".18"/><stop offset="1" stop-color="#5EEAD4" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="300" rx="22" fill="url(#bg)"/>
+<path d="M0 60H1200M0 120H1200M0 180H1200M0 240H1200M120 0V300M240 0V300M360 0V300M480 0V300M600 0V300M720 0V300M840 0V300M960 0V300M1080 0V300" stroke="#FFF" opacity=".07"/>
+<circle cx="1010" cy="145" r="165" fill="url(#g)"/>
+<g font-family="Inter, Arial, sans-serif">
+<text x="70" y="70" fill="#9FBAB1" font-size="18" letter-spacing="4">APPLIED DATA SCIENCE | BUSINESS INTELLIGENCE</text>
+<text x="70" y="143" fill="#F2FFF9" font-size="58" font-weight="700">NATIVE CHEFS</text>
+<text x="70" y="192" fill="#5EEAD4" font-size="25" font-weight="600">From transactional data to commercial decisions.</text>
+<text x="70" y="242" fill="#A8BFB8" font-size="18">Revenue reconciliation | menu demand | customer behaviour</text>
+</g>
+<g fill="none" stroke="#5EEAD4" stroke-width="2" opacity=".75"><rect x="902" y="70" width="228" height="160" rx="12"/><path d="M924 201H1108M924 201V95"/><rect x="940" y="116" width="35" height="85" rx="3" fill="#5EEAD4" fill-opacity=".22"/><rect x="990" y="132" width="35" height="69" rx="3" fill="#5EEAD4" fill-opacity=".22"/><rect x="1040" y="111" width="35" height="90" rx="3" fill="#5EEAD4" fill-opacity=".65"/><path d="M957 106L1007 122L1057 101" stroke="#BCFFF2" stroke-dasharray="4 5"/></g>
+<rect width="0" height="4" fill="#5EEAD4"><animate attributeName="width" values="0;1200;1200;0" keyTimes="0;.55;.86;1" dur="7s" repeatCount="indefinite"/></rect></svg>
